@@ -68,22 +68,83 @@ public class Main {
 
     // LES ITERABLES
     // Les tableaux
-    int[] tab = {1,2,3};// un tableau initialisé de 3 élements
-    IO.println(Arrays.toString(tab));
+    // int[] tab = {1,2,3};// un tableau initialisé de 3 élements
+    // IO.println(Arrays.toString(tab));
 
-    int[] tab2 = new int[10]; // un tableau de 10 élements max
-    tab2[0] = 2;
-    IO.println(Arrays.toString(tab2));
-    IO.println(tab2[0]);
+    // int[] tab2 = new int[10]; // un tableau de 10 élements max
+    // tab2[0] = 2;
+    // IO.println(Arrays.toString(tab2));
+    // IO.println(tab2[0]);
     
-    // IO.println(tab[3]); // erreur de compilation: index dépassé
+    // // IO.println(tab[3]); // erreur de compilation: index dépassé
     
-    // Les listes
-    List<Integer> listNumbers = new ArrayList<>();
-    listNumbers.add(2);
-    listNumbers.add(7);
-    listNumbers.add(10);
+    // // Les listes
+    // List<Integer> listNumbers = new ArrayList<>();
+    // listNumbers.add(2);
+    // listNumbers.add(7);
+    // listNumbers.add(10);
 
-    IO.println(listNumbers.get(1));
+    // IO.println(listNumbers.get(1));
+
+    // LES BOUCLES
+    for(int i = 0; i <= 10; i++){
+        IO.println("Hello world " + i);
     }
+
+    List<String> fruits = new ArrayList<>();
+    fruits.add("mangue");
+    fruits.add("banane");
+    fruits.add("papaye");
+
+    // Boucle for classique
+    for(int i = 0; i < fruits.size()-1; i++){
+        IO.println(fruits.get(i));
+    }
+
+
+    // Jointure des élements de la liste des fruits
+    String phrase = String.join(",", fruits);
+    IO.println(phrase);
+
+    // Boucle for-each
+    for(String fruit : fruits) IO.println(fruit);
+    
+  
+    String[] cities = {"Paris", "Lyon", "Marseille"};
+    // for(String city : cities) IO.println(city);
+
+    // Boucle while
+    int i = 0;
+    // while(i < cities.length){
+    //     IO.println(cities[i]);
+    //     i++;
+    // }
+
+    // Boucle do-while
+    // do {
+    //     if(i <  cities.length){ 
+    //         IO.println(cities[i]);
+    //     }
+    //     ++i;
+    // }while(cities != null && i < cities.length);
+
+    // Les instructions de boucles
+    // for(i = 0; i < cities.length; i++){
+    //     // Si la ville trouvée est Paris, aller à la ville suivante
+    //     if(cities[i] == "Paris"){
+    //         continue;
+    //     }
+
+    //     IO.println(cities[i]);
+    // }
+
+       for(i = 0; i < cities.length; i++){
+        // Si la ville trouvée est Lyon, interrompre la boucle
+        if(cities[i] == "Lyon"){
+            break;
+        }
+
+        IO.println(cities[i]);
+    }
+}
 }
