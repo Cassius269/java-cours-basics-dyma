@@ -9,28 +9,30 @@ import java.util.Scanner;
 public class Main {
     public static void main(String[] args) {
         System.out.println("Hello world!");
-       
-        run(100); // appel de la fonction statique run()
-        String eatenFood = eat(new String[] {"salade", "coca"});
-        IO.println(eatenFood);
+        String result = "resultat : " + add(1,3);
+        IO.println(result);
+
+        String fullName = display("Jean", "DUPONT");
+        IO.println(fullName);
     }
 
     /**
-     * Méthode pour courrir
-     * @param speed la vitesse pendant la course
+     * Méthode pour additionner deux nombres
+     * @param a Le premier nombre
+     * @param b Le deuxième nombre
+     * @return la somme des deux nombres en entrée
      */
-    public static void run(int speed){
-        IO.println("Courrir à une vitesse de " + speed + "km/h.");
+    private static int add(int a, int b){
+        return a+b;
     }
 
-    public static String eat(String[] foods){
-        String collectionFoods = "";
-
-        for (String food : foods) {
-                    // IO.println(food);
-                    collectionFoods = String.join(",",foods); // faire une phrase des repas mangés
-        }
-
-        return "L'utilisateur a mangé de " + collectionFoods;
+    /**
+     * Méthode pour retourner le nom complet d'une personne
+     * @param firstname Le prénom
+     * @param lastname Le nom de famille
+     * @return  le nom complet d'une personne
+     */
+    public static String display(String firstname, String lastname){
+        return firstname + " " + lastname;
     }
-    }
+}
