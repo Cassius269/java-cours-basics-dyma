@@ -6,33 +6,43 @@ import java.util.Arrays;
 import java.util.List;
 import java.util.Scanner;
 
+import com.fahami.cda.rectangle.Rectangle;
+
 public class Main {
     public static void main(String[] args) {
+        // Exercice 2
         System.out.println("Hello world!");
-        String result = "resultat : " + add(1,3);
-        IO.println(result);
+        
+        int number = 2;
+        String presentation = "Je m'appelle Jean";
 
-        String fullName = display("Jean", "DUPONT");
-        IO.println(fullName);
+        IO.println(increment(number));
+        IO.println(number);
+
+        IO.println(change(presentation));
+
+        // Exercice 3
+        Rectangle rectangle = new Rectangle();
+        rectangle.setHeight(400);
+        rectangle.setWidth(200);
+        rectangle.surface(); // Calcuer l'aire du rectangle
+        IO.println(rectangle.surface());
+
+        modifyRectangle(rectangle, 100, 50);
+        IO.println(rectangle.getHeight());
+        IO.println(rectangle.getWidth());
     }
 
-    /**
-     * Méthode pour additionner deux nombres
-     * @param a Le premier nombre
-     * @param b Le deuxième nombre
-     * @return la somme des deux nombres en entrée
-     */
-    private static int add(int a, int b){
-        return a+b;
+    public static int increment(int number){
+        return ++number;
     }
 
-    /**
-     * Méthode pour retourner le nom complet d'une personne
-     * @param firstname Le prénom
-     * @param lastname Le nom de famille
-     * @return  le nom complet d'une personne
-     */
-    public static String display(String firstname, String lastname){
-        return firstname + " " + lastname;
+    public static String change(String oldPresentation){
+       return oldPresentation = "Je m'appelle Paul";
+    }
+
+    public static void modifyRectangle(Rectangle r, int height, int width){
+        r.setHeight(height);
+        r.setWidth(width);
     }
 }

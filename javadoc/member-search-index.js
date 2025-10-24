@@ -1,1 +1,0 @@
-memberSearchIndex = [{"p":"com.fahami.cda","c":"Main","l":"display(String, String)","u":"display(java.lang.String,java.lang.String)","k":"6"},{"p":"com.fahami.cda","c":"Main","l":"Main()","u":"%3Cinit%3E()","k":"3"},{"p":"com.fahami.cda","c":"Main","l":"main(String[])","u":"main(java.lang.String[])","k":"6"}];updateSearchResults();
